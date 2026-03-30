@@ -1,0 +1,41 @@
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.app-header-rectangle {
+  background-color: #ffffff; 
+  width: 100%;
+  padding: 25px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.app-header-rectangle h1 {
+  font-size: 1.8rem;
+  color: #2c3e50; 
+}
+
+.app-header-rectangle p {
+  color: #7f8c8d;
+  font-size: 1rem;
+  margin-top: 8px;
+}
+
+.app-main {
+  width: 100%;
+}

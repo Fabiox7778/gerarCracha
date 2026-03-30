@@ -1,0 +1,125 @@
+.cardPrincipal {
+  background-color: rgba(255, 255, 255, 0.6); /* Fundo branco levemente transparente */
+  backdrop-filter: blur(5px);
+  border-radius: 12px;
+  padding: 40px;
+  display: flex;
+  gap: 40px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+}
+
+/* --- ESTILOS DO FORMULÁRIO (ESQUERDA) --- */
+.configuracoes {
+  flex: 1; /* Ocupa metade do espaço disponível */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.configuracoes h2 {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.inputGroup label {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.inputGroup input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  background-color: transparent;
+}
+
+.inputGroup input:focus {
+  border-color: #7da099;
+}
+
+.btnLimpar {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #d9534f; /* Cor vermelha do botão */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btnLimpar:hover {
+  background-color: #c9302c;
+}
+
+/* --- ESTILOS DO CRACHÁ (DIREITA) --- */
+.previewContainer {
+  flex: 1; /* Ocupa a outra metade */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cracha {
+  width: 250px;
+  height: 350px;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden; /* Importante para as faixas coloridas não vazarem nas bordas arredondadas */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+.crachaHeader {
+  background-color: #444; /* Cinza escuro/preto do topo */
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.crachaBody {
+  flex: 1; /* Faz esta parte crescer para empurrar o footer para baixo */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.crachaBody h3 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.crachaBody p {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.crachaFooter {
+  background-color: #5cb85c; /* Verde da base */
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
